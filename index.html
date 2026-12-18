@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Anuri Reigneth Portfolio</title>
-<meta name="claude:search" content="A personal portfolio styled as a phone and desktop computer: swipe up on a lock screen, then open apps for an about page, CV, UGC work, a video editing gallery, a Campus France case study, a celebrity social media role, games and a photo gallery. Maroon, pink and yellow with draggable app windows and a dock.">
+<meta name="claude:search" content="A personal portfolio styled as a phone and desktop computer: swipe up on a lock screen, then open apps for an about page, CV, UGC work, a video editing gallery, apps she is building, a Campus France case study, a celebrity social media role, games and a photo gallery. Maroon, pink and yellow with draggable app windows and a dock.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap">
@@ -119,6 +119,31 @@ button.widget:hover{transform:translateY(-3px)}
 .t-games{background:linear-gradient(135deg,#7a2bff,#ff3d7f)}
 .t-bucci{background:linear-gradient(160deg,#2a1a10,#0b0806)}
 .t-video{background:linear-gradient(150deg,#ff5f8a,#740b10 70%)}
+.t-build{background:linear-gradient(150deg,#5b2a86,#f08c45)}
+.bld-hero{border-radius:14px;padding:22px;margin-bottom:18px;color:#fff;background:radial-gradient(circle at 90% 10%,rgba(255,199,0,.4),transparent 45%),linear-gradient(135deg,#3a1556,#740b10)}
+.bld-hero .k{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
+.bld-hero h3{font-family:var(--display);font-size:clamp(1.6rem,4.4vw,2.4rem);line-height:.95;margin:8px 0 8px;color:var(--yellow)}
+.bld-hero p{margin:0;color:#ffe3ea;max-width:52ch}
+.proj{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:start;background:#fff;border:1px solid var(--win-line);border-radius:16px;padding:18px;margin-bottom:16px}
+.mock{width:150px;aspect-ratio:9/18;border-radius:24px;padding:10px;background:#1d0a0b;box-shadow:0 12px 26px rgba(60,0,10,.2)}
+.mock .scr{height:100%;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;gap:7px;padding:14px 10px}
+.mock .t{font-family:var(--display);font-size:1.1rem;line-height:1}
+.mock .row{border-radius:9px;padding:7px 8px;font-size:.62rem;font-weight:700}
+.m-bloom{background:linear-gradient(180deg,#f3e9fb,#fff)}
+.m-bloom .t{color:#5b2a86}
+.m-bloom .row{background:#fff;color:#5b2a86;box-shadow:0 2px 6px rgba(91,42,134,.15)}
+.m-bloom .sos{margin-top:auto;align-self:center;width:58px;height:58px;border-radius:50%;background:#e0344b;color:#fff;display:grid;place-items:center;font-family:var(--display);font-size:.8rem;box-shadow:0 0 0 6px rgba(224,52,75,.18)}
+.m-trend{background:linear-gradient(180deg,#fff4e8,#fff)}
+.m-trend .t{color:var(--maroon)}
+.m-trend .row{background:#fff;color:var(--ink,#22090c);border:1px solid #f0d6dd;display:flex;gap:6px;align-items:center}
+.m-trend .row i{width:10px;height:10px;border-radius:3px;border:1.5px solid var(--maroon);flex:0 0 auto}
+.m-trend .row i.on{background:var(--maroon)}
+.m-trend .pdf{margin-top:auto;border-radius:9px;background:var(--maroon);color:var(--yellow);text-align:center;padding:8px;font-size:.64rem;font-weight:800}
+.proj h4{font-family:var(--display);font-size:1.5rem;margin:2px 0 4px;color:var(--maroon)}
+.proj .st{display:inline-block;font-size:.7rem;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:8px}
+.proj p{margin:0 0 10px}
+.proj ul{margin:0 0 4px;padding-left:18px;line-height:1.55;font-size:.92rem}
+@media (max-width:560px){.proj{grid-template-columns:minmax(0,1fr)}.mock{margin:0 auto}}
 .vid-hero{border-radius:14px;padding:22px;margin-bottom:18px;color:#fff;background:radial-gradient(circle at 88% 12%,rgba(255,199,0,.45),transparent 42%),linear-gradient(135deg,#740b10,#2a0507)}
 .vid-hero .k{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
 .vid-hero h3{font-family:var(--display);font-size:clamp(1.6rem,4.4vw,2.4rem);line-height:.95;margin:8px 0 8px;color:var(--yellow)}
@@ -599,6 +624,55 @@ a.shot:hover{transform:rotate(-1deg) scale(1.02)}
   </div>
 </template>
 
+<template id="app-build">
+  <div class="wbody">
+    <div class="bld-hero">
+      <div class="k">Apps I'm building</div>
+      <h3>Building</h3>
+      <p>Products I design and build myself, from first idea to a working version you can try.</p>
+    </div>
+    <div class="proj">
+      <div class="mock" aria-hidden="true"><div class="scr m-bloom">
+        <div class="t">Bloom</div>
+        <div class="row">Community</div><div class="row">Safe Vault</div><div class="row">Contraction timer</div>
+        <div class="sos">SOS</div>
+      </div></div>
+      <div>
+        <span class="st" style="background:#f3e9fb;color:#5b2a86">Prototype · in progress</span>
+        <h4>Bloom</h4>
+        <p>A community, care and safety app for pregnant women.</p>
+        <ul>
+          <li>SOS button for emergencies</li>
+          <li>Safe Vault for private information</li>
+          <li>Contraction timer</li>
+          <li>A shield that disguises the app as a calculator, for privacy and safety</li>
+        </ul>
+        <div class="cta-row"><a class="cta" href="https://bloom-pregnancy-prototype.vercel.app/" target="_blank" rel="noopener">Try the prototype ↗</a></div>
+      </div>
+    </div>
+    <div class="proj">
+      <div class="mock" aria-hidden="true"><div class="scr m-trend">
+        <div class="t">Trend picks</div>
+        <div class="row"><i class="on"></i>Content for approval</div><div class="row"><i class="on"></i>Trends to recreate</div><div class="row"><i></i>Hooks this week</div>
+        <div class="pdf">Download PDF</div>
+      </div></div>
+      <div>
+        <span class="st" style="background:#e4fcc9;color:#2f6b3a">Live · free</span>
+        <h4>Trendspick</h4>
+        <p>A free tool for creators who make content for brands. It turns a week of content and trend ideas into one PDF the brand can approve.</p>
+        <ul>
+          <li>Add your content, the trends you want to recreate and this week's hooks</li>
+          <li>Download one PDF and send it to the brand</li>
+          <li>The brand taps the links, picks and approves, and sends it back</li>
+          <li>Saves your work in the browser; start a new week in one click</li>
+        </ul>
+        <div class="cta-row"><a class="cta" href="https://trendspick.vercel.app/" target="_blank" rel="noopener">Open Trendspick ↗</a></div>
+      </div>
+    </div>
+    <div class="cta-row"><button class="cta ghost" data-open="mail" type="button">Build something with me</button></div>
+  </div>
+</template>
+
 <template id="app-video">
   <div class="wbody">
     <div class="vid-hero">
@@ -714,6 +788,7 @@ const ICONS={
  tools:'<svg viewBox="0 0 24 24" fill="none" stroke="#740b10" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="6"/><path d="M5 4v5M3.5 4v3M6.5 4v3M5 9v11M19 4c-1.5 1-2 3-2 5h2v11"/></svg>',
  spam:'<svg viewBox="0 0 24 24" fill="#fff"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg>',
  gallery:'<svg viewBox="0 0 24 24" fill="none" stroke="#c9a46a" stroke-width="1.6" stroke-linejoin="round"><rect x="4" y="5" width="16" height="12" rx="1"/><rect x="6.5" y="7.5" width="11" height="7" fill="#efe9df" stroke="none"/><path d="M6.5 14.5l3.5-3.5 2.5 2.5 2-2 3 3" stroke="#151311"/><path d="M8 20h8"/></svg>',
+ build:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18.5h4"/><path d="M10 8l-2 2 2 2M14 8l2 2-2 2"/></svg>',
  video:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M17 10l4-2.5v9L17 14"/><path d="M8 9.5v5l4-2.5z" fill="#fff"/></svg>',
  bucci:'<svg viewBox="0 0 24 24" fill="none" stroke="#ffc700" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="9" width="18" height="11" rx="1.5"/><path d="M3 9l2.5-5 16 3-1.5 2"/><path d="M9 4.6l-1.8 3.8M14.5 5.6l-1.8 3.6"/></svg>',
  games:'<svg viewBox="0 0 24 24" fill="#fff"><path d="M7 8h10a5 5 0 014.8 6.4l-.9 3a2.3 2.3 0 01-4 .7L15 16H9l-1.9 2.1a2.3 2.3 0 01-4-.7l-.9-3A5 5 0 017 8z"/><path d="M7 11v4M5 13h4" stroke="#7a2bff" stroke-width="1.6" stroke-linecap="round"/><circle cx="16" cy="12" r="1.1" fill="#7a2bff"/><circle cx="18" cy="14" r="1.1" fill="#7a2bff"/></svg>',
@@ -730,6 +805,7 @@ const APPS={
  tools:{name:'Tools',title:'Tools & skills',tile:'t-tools'},
  spam:{name:'SPAM Girls',title:'SPAM Girls',tile:'t-spam'},
  gallery:{name:'Virtual gallery',title:'Skin & Light · virtual gallery',tile:'t-gallery',w:720},
+ build:{name:'Building',title:'Apps I\'m building',tile:'t-build',w:760},
  video:{name:'Video editing',title:'Video editing · edits I made',tile:'t-video',w:760},
  bucci:{name:'Bucci Franklin',title:'Social media manager & PA · Bucci Franklin',tile:'t-bucci',w:700},
  games:{name:'Games',title:'Naija Gist and Games',tile:'t-games',w:680},
@@ -741,8 +817,8 @@ const APPS={
 const iconHTML=(id,label=true)=>{const a=APPS[id];const inner=`<span class="tile ${a.tile}">${ICONS[id]}</span><span>${a.name}</span>`;
   return a.href?`<a class="icon" href="${a.href}" target="_blank" rel="noopener" data-app="${id}" aria-label="${a.name}">${inner}</a>`
               :`<button class="icon" type="button" data-open="${id}" data-app="${id}" aria-label="Open ${a.name}">${inner}</button>`};
-document.getElementById('icons').innerHTML=['notes','cv','reels','video','campus','bucci','tools','spam','mail','linkedin','instagram','gallery','games'].map(i=>iconHTML(i)).join('');
-document.getElementById('dock').innerHTML=['notes','cv','reels','video','campus','bucci','spam','mail'].map(i=>{const h=iconHTML(i);return ['cv','bucci','spam'].includes(i)?h.replace('class="icon"','class="icon hide-sm"'):h}).join('')+'<span class="sep hide-sm"></span>'+['linkedin','instagram'].map(i=>iconHTML(i).replace('class="icon"','class="icon hide-sm"')).join('')+'<span class="sep"></span>'+['gallery','games'].map(i=>iconHTML(i)).join('');
+document.getElementById('icons').innerHTML=['notes','cv','reels','video','campus','bucci','build','tools','spam','mail','linkedin','instagram','gallery','games'].map(i=>iconHTML(i)).join('');
+document.getElementById('dock').innerHTML=['notes','cv','reels','video','campus','bucci','build','spam','mail'].map(i=>{const h=iconHTML(i);return ['cv','bucci','build','spam'].includes(i)?h.replace('class="icon"','class="icon hide-sm"'):h}).join('')+'<span class="sep hide-sm"></span>'+['linkedin','instagram'].map(i=>iconHTML(i).replace('class="icon"','class="icon hide-sm"')).join('')+'<span class="sep"></span>'+['gallery','games'].map(i=>iconHTML(i)).join('');
 
 /* clock (Lagos) */
 function tick(){const d=new Date();
