@@ -143,6 +143,11 @@ button.widget:hover{transform:translateY(-3px)}
 .proj .st{display:inline-block;font-size:.7rem;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:8px}
 .proj p{margin:0 0 10px}
 .proj ul{margin:0 0 4px;padding-left:18px;line-height:1.55;font-size:.92rem}
+.m-between{background:radial-gradient(circle at 50% 40%,#2f6b4a,#163a28);align-items:center}
+.m-between .t{color:#fff;font-size:1rem;align-self:flex-start}
+.m-between .card{margin-top:14px;width:84px;aspect-ratio:5/7;border-radius:10px;background:#7a1f2b;border:3px solid #fff;box-shadow:0 8px 16px rgba(0,0,0,.35);background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.14) 0 4px,transparent 4px 9px)}
+.m-between .card.f{transform:rotate(-8deg) translateX(-10px);margin-top:-104px;background:#fff;border-color:#fff;color:#7a1f2b;font-size:.56rem;font-weight:800;display:grid;place-items:center;text-align:center;padding:8px;background-image:none}
+.m-between .hint{margin-top:auto;color:#d9f2e3;font-size:.56rem;font-weight:700;text-align:center}
 @media (max-width:560px){.proj{grid-template-columns:minmax(0,1fr)}.mock{margin:0 auto}}
 .vid-hero{border-radius:14px;padding:22px;margin-bottom:18px;color:#fff;background:radial-gradient(circle at 88% 12%,rgba(255,199,0,.45),transparent 42%),linear-gradient(135deg,#740b10,#2a0507)}
 .vid-hero .k{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
@@ -667,6 +672,26 @@ a.shot:hover{transform:rotate(-1deg) scale(1.02)}
           <li>Saves your work in the browser; start a new week in one click</li>
         </ul>
         <div class="cta-row"><a class="cta" href="https://trendspick.vercel.app/" target="_blank" rel="noopener">Open Trendspick ↗</a></div>
+      </div>
+    </div>
+    <div class="proj">
+      <div class="mock" aria-hidden="true"><div class="scr m-between">
+        <div class="t">Between Us</div>
+        <div class="card"></div>
+        <div class="card f">What do you wish people asked you more?</div>
+        <div class="hint">Flip · answer · pass the phone</div>
+      </div></div>
+      <div>
+        <span class="st" style="background:#fbe3e6;color:#7a1f2b">Playable</span>
+        <h4>Between Us</h4>
+        <p>A conversation card game played on one phone. Pick a deck, flip a card, answer honestly, then pass the phone.</p>
+        <ul>
+          <li>Eleven conversation decks for couples, friends, family, exes and strangers</li>
+          <li>An 18+ deck of flirty dares for adult couples</li>
+          <li>Tap to flip, swipe to deal the next card</li>
+          <li>Save your favourite cards</li>
+        </ul>
+        <div class="cta-row"><a class="cta" href="https://between-us-app-gamma.vercel.app/" target="_blank" rel="noopener">Play Between Us ↗</a></div>
       </div>
     </div>
     <div class="cta-row"><button class="cta ghost" data-open="mail" type="button">Build something with me</button></div>
